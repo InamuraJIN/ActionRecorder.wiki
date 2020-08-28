@@ -23,8 +23,8 @@ Remove Category "Warning!"Message<br>
 ReName the same name automatically<br>
 Auto check for updates<br>
 Update Restart Button & Caution Message<br>
-Put the Updatas Button on the Help tab<br>
-Pie menue<br>
+Put the Updates Button on the Help tab<br>
+Pie Menu<br>
 Set Random Value Macros<br>
 Icon Search Window<br>
 Category's [Move UP&Down] Button to the Advanced Menu<br>
