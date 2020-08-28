@@ -2,6 +2,13 @@
 
 # UPdate
 
+### V3.4.1<br>
+ August 28, 2020<br>
+
+- **Bag fix<br>**
+Import "ActionRecorderButtons.zip" is not working
+Global Actions disappear
+
 ### V3.4.0<br>
  August 27, 2020<br>
  
