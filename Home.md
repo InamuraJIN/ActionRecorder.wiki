@@ -5,14 +5,14 @@
 ### V3.4.1<br>
  August 28, 2020<br>
 
-- **Bag fix<br>**
+- **Bug fix<br>**
 Import "ActionRecorderButtons.zip" is not working<br>
 Global Actions disappear<br>
 
 ### V3.4.0<br>
  August 27, 2020<br>
  
-- **Bag fix<br>**
+- **Bug fix<br>**
 Multiple Global Action buttons have been selected<br>
 Global Actions doesn't load<br>
 Macro not matched by moving button<br>
@@ -32,7 +32,7 @@ Category's [Move UP&Down] Button to the Advanced Menu<br>
 ### V3.3.1<br>
  August 22, 2020<br>
 
-- **Bag fix<br>**
+- **Bug fix<br>**
 Some of the URLs have been corrected.<br>
 
 
