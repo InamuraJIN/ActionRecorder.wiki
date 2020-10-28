@@ -6,25 +6,25 @@
 　October 28, 2020.
 
 - **Bug fix<br>**
-GlobalActions was missing from the display
-LocalActions was missing from the display
-LocalActions was missing from the project file
+GlobalActions was missing from the display<br>
+LocalActions was missing from the display<br>
+LocalActions was missing from the project file<br>
 
 
 ### V3.5.0<br>
-　October 25, 2020.
-This add-on is only officially supported in Blender 2.9x
-If you use 2.83x, please download this
-https://github.com/InamuraJIN/ActionRecorder/tree/2.83x
+　October 25, 2020.<br>
+This add-on is only officially supported in Blender 2.9x<br>
+If you use 2.83x, please download this<br>
+https://github.com/InamuraJIN/ActionRecorder/tree/2.83x<br>
 
 - **New Features<br>**
-If you can't get the macro information, you can insert an Empty macro
-You can use the Sleep Macro
-You can change a shortcut key from the Add-ons tab in UserPreference
-Custom categories are available
-You can edit the LocalAction name directly
-You can use your own icons
-Clear Operator Button was installed.
+If you can't get the macro information, you can insert an Empty macro<br>
+You can use the Sleep Macro<br>
+You can change a shortcut key from the Add-ons tab in UserPreference<br>
+Custom categories are available<br>
+You can edit the LocalAction name directly<br>
+You can use your own icons<br>
+Clear Operator Button was installed.<br>
 
 
 ### V3.4.1<br>
