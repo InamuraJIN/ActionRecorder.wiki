@@ -2,6 +2,23 @@
 
 # UPdate
 
+### V3.5.0<br>
+　October 27, 2020.
+This add-on is only officially supported in Blender 2.9x
+If you use 2.83x, please download this
+https://github.com/InamuraJIN/ActionRecorder/tree/2.83x
+
+If you can't get the macro information, you can insert an Empty macro
+You can use the Sleep Macro
+You can change a shortcut key from the Add-ons tab in UserPreference
+Custom categories are available
+You can edit the LocalAction name directly
+You can use your own icons
+Clear Operator Button was installed.
+
+- **New Features<br>**
+
+
 ### V3.4.1<br>
  August 28, 2020<br>
 
