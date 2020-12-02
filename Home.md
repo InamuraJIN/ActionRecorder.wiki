@@ -2,6 +2,20 @@
 
 # UPdate
 
+### V3.5.4<br>
+　December 1, 2020.
+
+- **New Features<br>**
+Added the LoadLocalAction button<br>
+"Copy to ActRec" menu to the right-click menu<br>
+set whether the category is displayed in each Mode and window or not<br>
+Various events can now be added<br>
+
+- **Bug fix<br>**
+SleepMacro is available for 2.83x<br>
+LocalAction can now be auto-saved<br>
+And 15 other bug fixes<br>
+
 ### V3.5.3<br>
 　October 28, 2020.
 
