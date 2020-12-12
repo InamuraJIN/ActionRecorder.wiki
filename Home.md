@@ -1,6 +1,6 @@
 [Read More](https://inamurajin.wixsite.com/website/post/action-recorder-update)
 
-# UPdate
+# Update
 
 ### V3.5.5<br>
 　December 1, 2020.
