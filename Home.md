@@ -6,18 +6,18 @@
 　12/22/2020.<br>
 
 - **New Features<br>**
-Show Error Macro
-Show custom icons in a separate list
-If there are no categories, display the "Add category first" Message instead
+Show Error Macro<br>
+Show custom icons in a separate list<br>
+If there are no categories, display the "Add category first" Message instead<br>
 
 
 - **Bug fix<br>**
-Auto-Save Icon
-"Copy To ActRec" was missing in some right-click menus
-Made it easier to see where to click(LocAct icon setting)
-Add some tooltips
-Category overlaps(GloAct)
-Load LocAct button does not work properly
+Auto-Save Icon<br>
+"Copy To ActRec" was missing in some right-click menus<br>
+Made it easier to see where to click(LocAct icon setting)<br>
+Add some tooltips<br>
+Category overlaps(GloAct)<br>
+Load LocAct button does not work properly<br>
 
 
 ### V3.5.5<br>
