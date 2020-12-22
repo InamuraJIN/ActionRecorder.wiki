@@ -2,8 +2,26 @@
 
 # Update
 
+### V3.5.6<br>
+　12/22/2020.<br>
+
+- **New Features<br>**
+Show Error Macro
+Show custom icons in a separate list
+If there are no categories, display the "Add category first" Message instead
+
+
+- **Bug fix<br>**
+Auto-Save Icon
+"Copy To ActRec" was missing in some right-click menus
+Made it easier to see where to click(LocAct icon setting)
+Add some tooltips
+Category overlaps(GloAct)
+Load LocAct button does not work properly
+
+
 ### V3.5.5<br>
-　December 1, 2020.
+　12/1/2020.<br>
 
 - **New Features<br>**
 Added the LoadLocalAction button<br>
@@ -17,7 +35,7 @@ LocalAction can now be auto-saved<br>
 And 15 other bug fixes<br>
 
 ### V3.5.3<br>
-　October 28, 2020.
+　10/28/2020.<br>
 
 - **Bug fix<br>**
 GlobalActions was missing from the display<br>
@@ -26,7 +44,7 @@ LocalActions was missing from the project file<br>
 
 
 ### V3.5.0<br>
-　October 25, 2020.<br>
+　10/25/2020.<br>
 This add-on is only officially supported in Blender 2.9x<br>
 If you use 2.83x, please download this<br>
 https://github.com/InamuraJIN/ActionRecorder/tree/2.83x<br>
@@ -42,14 +60,14 @@ Clear Operator Button was installed.<br>
 
 
 ### V3.4.1<br>
- August 28, 2020<br>
+ 8/28/2020<br>
 
 - **Bug fix<br>**
 Import "ActionRecorderButtons.zip" is not working<br>
 Global Actions disappear<br>
 
 ### V3.4.0<br>
- August 27, 2020<br>
+ 8/27/2020<br>
  
 - **Bug fix<br>**
 Multiple Global Action buttons have been selected<br>
@@ -69,7 +87,7 @@ Icon Search Window<br>
 Category's [Move UP&Down] Button to the Advanced Menu<br>
 
 ### V3.3.1<br>
- August 22, 2020<br>
+ 8/22/2020<br>
 
 - **Bug fix<br>**
 Some of the URLs have been corrected.<br>
@@ -77,7 +95,7 @@ Some of the URLs have been corrected.<br>
 
 
 ### V3.3.0<br>
- August 21, 2020<br>
+ 8/218/2020<br>
 
 - **New Features<br>**
 Changed the name of each part of the work window.<br>
