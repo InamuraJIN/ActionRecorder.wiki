@@ -6,12 +6,12 @@
 　11/07/2022.<br>
 
 - **Some changes<br>**
-- rework of the whole addon<br>
-- improved tracking and creation of actions<br>
-- new save system<br>
-- added logging system<br>
-- improved update functionality <br>
-- many bug fixes<br>
+rework of the whole addon<br>
+improved tracking and creation of actions<br>
+new save system<br>
+added logging system<br>
+improved update functionality <br>
+many bug fixes<br>
 
 
 ### V3.5.6<br>
